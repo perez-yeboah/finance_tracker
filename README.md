@@ -1,4 +1,4 @@
-# fiance_tracker
+# finance_tracker
 
 A new Flutter project.
 
