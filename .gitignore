@@ -23,6 +23,27 @@ migrate_working_dir/
 # is commented out by default.
 #.vscode/
 
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+.pub/
+build/
+ios/Pods/
+android/.gradle/
+android/app/build/
+*.lock
+
+# IDE
+.idea/
+.vscode/
+
+# Hive database files
+*.hive
+*.lock
+
+# macOS
+.DS_Store
+
 # Flutter/Dart/Pub related
 **/doc/api/
 **/ios/Flutter/.last_build_id
